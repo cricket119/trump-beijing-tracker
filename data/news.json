@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T16:27:56.441931+00:00",
+  "last_updated": "2026-11-29T00:52:52.467556+00:00",
   "total": 6,
   "articles": [
     {
@@ -7,12 +7,11 @@
       "title": "Trump-Xi summits unlikely to solve China's rare-earth licensing maze",
       "summary": "",
       "link": "https://asia.nikkei.com/opinion/trump-xi-summits-unlikely-to-solve-china-s-rare-earth-licensing-maze",
-      "published": "2026-11-28T16:28:08.865227+00:00",
+      "published": "2026-11-29T00:53:03.812382+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "特朗普-习近平峰会不太可能解决中国的稀土许可迷局"
+      "source_category": "asia"
     },
     {
       "id": "c09589916d27",
@@ -23,8 +22,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普的最新关税举措如何使印度在与亚洲出口国竞争中占据优势"
+      "source_category": "business"
     },
     {
       "id": "50b1bc26ab32",
@@ -35,8 +33,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
+      "source_category": "chinese_official"
     },
     {
       "id": "2c9f49adac2e",
@@ -47,8 +44,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "source_category": "chinese_official"
     },
     {
       "id": "28925d7651b5",
@@ -59,8 +55,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
@@ -71,8 +66,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "source_category": "business"
     }
   ]
 }
