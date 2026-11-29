@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:52:52.467556+00:00",
+  "last_updated": "2026-11-29T12:45:00.204246+00:00",
   "stocks": [
     {
       "symbol": "TSLA",
@@ -184,9 +184,9 @@
       "symbol": "000001.SS",
       "name": "上证综指",
       "region": "CN",
-      "price": 3606.487,
+      "price": 3606.4868,
       "prev_close": 3538.948,
-      "change": 67.539,
+      "change": 67.5388,
       "change_pct": 1.91,
       "currency": "CNY",
       "market_state": "UNKNOWN"
@@ -217,10 +217,10 @@
       "symbol": "CNY=X",
       "name": "USD/CNY",
       "region": "FX",
-      "price": 6.6449,
+      "price": 6.6541,
       "prev_close": 6.677,
-      "change": -0.0321,
-      "change_pct": -0.48,
+      "change": -0.0229,
+      "change_pct": -0.34,
       "currency": "CNY",
       "market_state": "UNKNOWN"
     }
