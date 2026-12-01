@@ -1,18 +1,54 @@
 {
-  "last_updated": "2026-11-30T20:36:20.673591+00:00",
-  "total": 7,
+  "last_updated": "2026-12-01T12:49:01.584963+00:00",
+  "total": 9,
   "articles": [
     {
-      "id": "4bb8596041ef",
-      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
-      "summary": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
+      "id": "7c8eaf5e7544",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T12:13:15+00:00",
+      "source": "BBC",
+      "source_color": "#BB1919",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "英伟达的黄仁勋因涉嫌中国间谍问题而面临国会的国家安全质询"
+    },
+    {
+      "id": "b1606bf60bec",
+      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi Jinping?",
+      "summary": "The leaders of North Korea and China held a summit meeting on Tuesday. Mr. Kim remains heavily dependent on Beijing, which can build leverage by being a conduit between him and President Trump.",
       "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "published": "2026-11-30T16:05:33+00:00",
+      "published": "2026-12-01T11:15:04+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
-      "title_zh": "金正恩为何要访华，习近平从中能得到什么？"
+      "title_zh": "金正恩为何访华，习近平从中能得到什么？"
+    },
+    {
+      "id": "4b1837e72766",
+      "title": "Trump Administration Warns US Firms Over China Risks",
+      "summary": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops.\n\nToday's guests: Janet Henry, HSBC Global Chief Economist; Tal Cohen, Nasdaq President; Jim O'Neill, Member of the UK House of Lords\n (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video",
+      "published": "2026-12-01T10:43:14+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普政府就中国风险向美国企业发出警告"
+    },
+    {
+      "id": "8e748bc16ac3",
+      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+      "published": "2026-11-30T22:42:27+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "朝鲜领导人金正恩将访问中国"
     },
     {
       "id": "151e886a4577",
@@ -25,18 +61,6 @@
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "金正恩访华是否会促成与特朗普的会晤？"
-    },
-    {
-      "id": "8e748bc16ac3",
-      "title": "North Korean Leader Kim Jong Un to Visit China",
-      "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-      "published": "2026-11-30T06:50:48+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "朝鲜领导人金正恩将访问中国"
     },
     {
       "id": "50b1bc26ab32",
@@ -72,7 +96,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -84,7 +108,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
