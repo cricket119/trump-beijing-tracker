@@ -1,30 +1,18 @@
 {
-  "last_updated": "2026-12-03T17:36:16.388591+00:00",
-  "total": 6,
+  "last_updated": "2026-12-04T10:01:16.858482+00:00",
+  "total": 5,
   "articles": [
     {
-      "id": "ca99e1c24155",
-      "title": "Mayor of Mexico’s ‘Hamptons’ arrested in extortion probe",
-      "summary": "Government has been under pressure from US President Donald Trump to take a more aggressive approach to drug cartels",
-      "link": "https://www.ft.com/content/c120a3d0-6169-48c9-bdf6-5ac195c2a5b5?syn-25a6b1a6=1",
-      "published": "2026-12-03T16:46:26+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
+      "id": "542e620be281",
+      "title": "Trump may have to go through Xi or Putin to reach Kim",
+      "summary": "",
+      "link": "https://asia.nikkei.com/opinion/trump-may-have-to-go-through-xi-or-putin-to-reach-kim",
+      "published": "2026-12-04T10:01:30.734048+00:00",
+      "source": "Nikkei Asia",
+      "source_color": "#E60012",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "墨西哥“汉普顿”市长在勒索调查中被捕"
-    },
-    {
-      "id": "27362dc5888b",
-      "title": "North Korea and China pledged closer ties in Kim's first state visit",
-      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T05:04:02+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "在金正恩的首次国事访问中，朝鲜和中国承诺加强关系"
+      "source_category": "asia",
+      "title_zh": "特朗普可能需要通过习近平或普京才能与金正恩沟通"
     },
     {
       "id": "50b1bc26ab32",
@@ -48,7 +36,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家指出该言论“单方面”，印度方面未予确认。"
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
