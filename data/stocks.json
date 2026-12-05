@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T05:00:49.824724+00:00",
+  "last_updated": "2026-12-05T16:39:55.506231+00:00",
   "stocks": [
     {
       "symbol": "TSLA",
@@ -217,10 +217,10 @@
       "symbol": "CNY=X",
       "name": "USD/CNY",
       "region": "FX",
-      "price": 6.6693,
+      "price": 6.6548,
       "prev_close": 6.664,
-      "change": 0.0053,
-      "change_pct": 0.08,
+      "change": -0.0092,
+      "change_pct": -0.14,
       "currency": "CNY",
       "market_state": "UNKNOWN"
     }
