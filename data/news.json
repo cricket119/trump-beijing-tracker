@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-04T20:00:50.839726+00:00",
+  "last_updated": "2026-12-05T05:00:49.824724+00:00",
   "total": 6,
   "articles": [
     {
-      "id": "542e620be281",
-      "title": "Trump may have to go through Xi or Putin to reach Kim",
-      "summary": "",
-      "link": "https://asia.nikkei.com/opinion/trump-may-have-to-go-through-xi-or-putin-to-reach-kim",
-      "published": "2026-12-04T20:01:03.839973+00:00",
-      "source": "Nikkei Asia",
-      "source_color": "#E60012",
+      "id": "91c9bb214ed0",
+      "title": "US to Allow Chinese Critical Minerals Despite Trump Ban",
+      "summary": "The Pentagon is telling defense contractors it will offer waivers to a ban on the use of Chinese critical minerals even after tighter White House restrictions take effect Jan. 1, highlighting the challenge the US military faces in developing alternative supplies. With less than a month to go before the deadline to eliminate dependence on Chinese supplies, Pentagon officials have told major contractors that waivers will be granted in urgent cases, according to people familiar with the situation who asked not to be identified discussing matters that aren’t public.  Joe Deaux, Bloomberg News Corp",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-to-allow-chinese-critical-minerals-despite-trump-ban-video",
+      "published": "2026-12-04T21:26:08+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "特朗普可能需要通过习近平或普京才能接触到金正恩"
+      "source_category": "business",
+      "title_zh": "尽管特朗普下达禁令，美国仍将允许中国关键矿产进口"
     },
     {
       "id": "77c15aac9135",
@@ -24,7 +24,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普表示，他在黄的证词中“没有看到任何犯罪行为”，并希望国会结束听证会。"
+      "title_zh": "特朗普表示，他在黄晓松的证词中“没有看到任何犯罪行为”，希望国会结束听证会"
     },
     {
       "id": "50b1bc26ab32",
@@ -60,7 +60,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
