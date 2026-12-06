@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-06T12:43:09.310693+00:00",
+  "last_updated": "2026-12-06T22:30:14.766102+00:00",
   "total": 6,
   "articles": [
     {
-      "id": "fba277a9487d",
-      "title": "Trump’s Defense Vision Meets a Divided Congress",
-      "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alongside Christina Ruffini and Tim Stenovec, speaks with Bloomberg’s Courtney McBride and Axios’ Hans Nichols about the political obstacles facing Trump’s spending proposal and the administration’s national security priorities. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
-      "published": "2026-12-05T13:15:27+00:00",
+      "id": "d908082ebd8d",
+      "title": "CIA Says It Flagged Nvidia Security Concerns",
+      "summary": "Wall Street Journal national security reporter Vera Bergengruen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA Director John Ratcliffe’s acknowledgment that intelligence agencies flagged national security concerns involving Nvidia CEO Jensen Huang and a Chinese businesswoman, raising questions about what administration officials knew and how they responded. Bergengruen also examines the Trump administration’s pressure campaign against Cuba and how the US operation that ousted Venezuela’s Nicolás Maduro is being used to send a warning to Havana. (Source:",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
+      "published": "2026-12-06T14:00:50+00:00",
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普的国防愿景遭遇分裂的国会"
+      "title_zh": "美国中央情报局称其已标记Nvidia的安全问题"
     },
     {
       "id": "77c15aac9135",
@@ -36,7 +36,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -72,7 +72,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
