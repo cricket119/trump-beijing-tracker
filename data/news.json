@@ -1,31 +1,7 @@
 {
-  "last_updated": "2026-12-06T22:30:14.766102+00:00",
-  "total": 6,
+  "last_updated": "2026-12-07T04:59:41.475887+00:00",
+  "total": 4,
   "articles": [
-    {
-      "id": "d908082ebd8d",
-      "title": "CIA Says It Flagged Nvidia Security Concerns",
-      "summary": "Wall Street Journal national security reporter Vera Bergengruen joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA Director John Ratcliffe’s acknowledgment that intelligence agencies flagged national security concerns involving Nvidia CEO Jensen Huang and a Chinese businesswoman, raising questions about what administration officials knew and how they responded. Bergengruen also examines the Trump administration’s pressure campaign against Cuba and how the US operation that ousted Venezuela’s Nicolás Maduro is being used to send a warning to Havana. (Source:",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video",
-      "published": "2026-12-06T14:00:50+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "美国中央情报局称其已标记Nvidia的安全问题"
-    },
-    {
-      "id": "77c15aac9135",
-      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-      "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "published": "2026-12-04T16:50:00+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普表示，他在黄的证词中“没有看到任何犯罪行为”，并希望国会结束听证会。"
-    },
     {
       "id": "50b1bc26ab32",
       "title": "China stresses Taiwan at 'core of core interests' after Xi-Trump call; Room for 'relying on US for independence' illusion will only shrink further: expert",
