@@ -1,66 +1,54 @@
 {
-  "last_updated": "2026-12-10T19:00:49.208759+00:00",
-  "total": 9,
+  "last_updated": "2026-12-11T09:54:02.484922+00:00",
+  "total": 8,
   "articles": [
     {
-      "id": "35708d592a58",
-      "title": "Trump signs new US crime orders after fatal beating of Chinese immigrant",
-      "summary": "The US presidents largely symbolic executive order includes a host of measures aimed at addressing violent offences.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant?traffic_source=rss",
-      "published": "2026-12-10T18:11:34+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
+      "id": "828542256262",
+      "title": "Trump says US will extend China trade truce ahead of Xi meeting",
+      "summary": "",
+      "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
+      "published": "2026-12-11T09:54:17.121480+00:00",
+      "source": "Nikkei Asia",
+      "source_color": "#E60012",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普在华人移民遭殴打致死后签署美国新犯罪令"
+      "source_category": "asia",
+      "title_zh": "特朗普表示，美国将在习近平访美前延长中美贸易休战期"
     },
     {
-      "id": "b2dc54a93d3e",
-      "title": "Trump says US will extend trade truce with China",
-      "summary": "Key China-US trade agreement was set to expire January 10.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
-      "published": "2026-12-10T16:39:21+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
+      "id": "c6c63b611dc9",
+      "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+      "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+      "published": "2026-12-11T07:48:07+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
-      "title_zh": "特朗普表示美国将延长与中国的贸易休战期"
+      "title_zh": "习近平的王牌：与总统搞好关系，无视华盛顿"
     },
     {
-      "id": "c32cf034233e",
-      "title": "Trump says US and China will extend trade truce",
-      "summary": "US president to meet China’s Xi Jinping at G20 summit next week",
-      "link": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
-      "published": "2026-12-10T14:36:18+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
+      "id": "63de22906f6c",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T06:03:06+00:00",
+      "source": "BBC",
+      "source_color": "#BB1919",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普表示，美国和中国将延长贸易休战期"
+      "source_category": "international",
+      "title_zh": "美国封锁加剧，古巴人的心理健康濒临崩溃"
     },
     {
       "id": "e9add2a3949e",
       "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
       "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
       "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-      "published": "2026-12-10T12:35:38+00:00",
+      "published": "2026-12-11T00:11:36+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "一位美国地震学家的妻子称，在中国国家主席习近平与美国总统特朗普会晤前，中国曾秘密审判她的丈夫。"
-    },
-    {
-      "id": "1d7af585317d",
-      "title": "Soybeans Briefly Rise as Trump Says China Will ‘Buy a Lot More’",
-      "summary": "Soybeans jumped after US President Donald Trump said the US and China would extend a trade truce and that the Asian nation would “buy a lot more soybeans.” But the rally faded as the president didn’t provide further details.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report",
-      "published": "2026-12-10T04:52:45+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普称中国将“大量增加采购”，大豆价格小幅上涨"
     },
     {
       "id": "50b1bc26ab32",
@@ -108,7 +96,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
     }
   ]
 }
