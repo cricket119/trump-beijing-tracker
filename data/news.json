@@ -1,18 +1,42 @@
 {
-  "last_updated": "2026-12-11T09:54:02.484922+00:00",
-  "total": 8,
+  "last_updated": "2026-12-12T04:42:27.632766+00:00",
+  "total": 9,
   "articles": [
     {
       "id": "828542256262",
       "title": "Trump says US will extend China trade truce ahead of Xi meeting",
       "summary": "",
       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
-      "published": "2026-12-11T09:54:17.121480+00:00",
+      "published": "2026-12-12T04:42:40.522614+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
       "source_category": "asia",
-      "title_zh": "特朗普表示，美国将在习近平访美前延长中美贸易休战期"
+      "title_zh": "特朗普表示，美国将在与习近平会晤前延长中美贸易休战期"
+    },
+    {
+      "id": "2fc126b75438",
+      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+      "summary": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+      "published": "2026-12-12T00:48:35+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "尽管出现蚕蝇蛆病例，美国仍将开放德克萨斯州港口，以供墨西哥牛只入境"
+    },
+    {
+      "id": "4a58a1b15fca",
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "published": "2026-12-11T16:44:01+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普政府加紧施压古巴领导层流亡海外"
     },
     {
       "id": "c6c63b611dc9",
@@ -39,18 +63,6 @@
       "title_zh": "美国封锁加剧，古巴人的心理健康濒临崩溃"
     },
     {
-      "id": "e9add2a3949e",
-      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-      "summary": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-      "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
-      "published": "2026-12-11T00:11:36+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "一位美国地震学家的妻子称，在中国国家主席习近平与美国总统特朗普会晤前，中国曾秘密审判她的丈夫。"
-    },
-    {
       "id": "50b1bc26ab32",
       "title": "China stresses Taiwan at 'core of core interests' after Xi-Trump call; Room for 'relying on US for independence' illusion will only shrink further: expert",
       "summary": "",
@@ -60,7 +72,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -84,7 +96,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
