@@ -1,30 +1,66 @@
 {
-  "last_updated": "2026-12-12T04:42:27.632766+00:00",
-  "total": 9,
+  "last_updated": "2026-12-12T23:28:45.341356+00:00",
+  "total": 11,
   "articles": [
     {
-      "id": "828542256262",
-      "title": "Trump says US will extend China trade truce ahead of Xi meeting",
-      "summary": "",
-      "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
-      "published": "2026-12-12T04:42:40.522614+00:00",
-      "source": "Nikkei Asia",
-      "source_color": "#E60012",
+      "id": "58dfae15a285",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "published": "2026-12-12T20:28:14+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "特朗普表示，美国将在与习近平会晤前延长中美贸易休战期"
+      "source_category": "business",
+      "title_zh": "特朗普预计将在G20峰会上签署越南贸易协议并与中国习近平会晤"
     },
     {
-      "id": "2fc126b75438",
-      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-      "summary": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
-      "published": "2026-12-12T00:48:35+00:00",
+      "id": "bc6e40b19026",
+      "title": "Anduril CEO Says US Must Scale Up Weapons Production",
+      "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s proposed $1.5 trillion defense budget, Anduril’s revenue growth to about $4.5 billion this year and why the company is in no rush to pursue an IPO. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
+      "published": "2026-12-12T15:50:16+00:00",
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "尽管出现蚕蝇蛆病例，美国仍将开放德克萨斯州港口，以供墨西哥牛只入境"
+      "title_zh": "Anduril首席执行官表示美国必须扩大武器生产规模"
+    },
+    {
+      "id": "c7e950b6c8b2",
+      "title": "Rubio and Vance Navigate Political Paths Beyond Trump",
+      "summary": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and Secretary of State Marco Rubio are positioning themselves ahead of the 2028 presidential election. Mason also examines their differing approaches to the Nvidia controversy and prospects for progress on US trade negotiations with China, Canada and Mexico. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-12/rubio-and-vance-navigate-political-paths-beyond-trump-video",
+      "published": "2026-12-12T15:42:56+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "鲁比奥和万斯探索特朗普之外的政治道路"
+    },
+    {
+      "id": "52feb7fa8781",
+      "title": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
+      "summary": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls and the US-China trade truce could shape talks between Presidents Donald Trump and Xi Jinping. Parker also examines diplomatic tensions over Russia’s participation and prospects for US trade agreements with Canada and Mexico. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-12/trump-xi-meeting-set-to-dominate-miami-g-20-summit-video",
+      "published": "2026-12-12T15:38:32+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普与习近平的会晤将成为迈阿密G20峰会的主导话题"
+    },
+    {
+      "id": "43eb4429dff2",
+      "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
+      "summary": "Bloomberg News congressional reporter Erik Wasson and Justice Department reporter Chris Strohm join Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the Senate’s passage of a short-term funding bill avoiding a shut down and the legislative battles facing Congress before year-end. They also examine the investigation into alleged smuggling of Nvidia chips to China, Commerce Secretary Howard Lutnick’s upcoming congressional testimony and Democrats’ plans to increase oversight of the Trump administration. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
+      "published": "2026-12-12T14:07:47+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "国会面临年终国防和英伟达之争"
     },
     {
       "id": "4a58a1b15fca",
@@ -51,18 +87,6 @@
       "title_zh": "习近平的王牌：与总统搞好关系，无视华盛顿"
     },
     {
-      "id": "63de22906f6c",
-      "title": "Cubans' mental health at breaking point as US blockade bites",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T06:03:06+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "美国封锁加剧，古巴人的心理健康濒临崩溃"
-    },
-    {
       "id": "50b1bc26ab32",
       "title": "China stresses Taiwan at 'core of core interests' after Xi-Trump call; Room for 'relying on US for independence' illusion will only shrink further: expert",
       "summary": "",
@@ -72,7 +96,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -96,7 +120,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -107,8 +131,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "source_category": "business"
     }
   ]
 }

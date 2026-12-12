@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T04:42:27.632766+00:00",
+  "last_updated": "2026-12-12T23:28:45.341356+00:00",
   "stocks": [
     {
       "symbol": "TSLA",
@@ -162,9 +162,9 @@
       "symbol": "^DJI",
       "name": "Dow Jones",
       "region": "US",
-      "price": 48993.9,
+      "price": 48993.88,
       "prev_close": 50760.79,
-      "change": -1766.89,
+      "change": -1766.91,
       "change_pct": -3.48,
       "currency": "USD",
       "market_state": "UNKNOWN"
@@ -217,10 +217,10 @@
       "symbol": "CNY=X",
       "name": "USD/CNY",
       "region": "FX",
-      "price": 6.6762,
+      "price": 6.6723,
       "prev_close": 6.6701,
-      "change": 0.0061,
-      "change_pct": 0.09,
+      "change": 0.0022,
+      "change_pct": 0.03,
       "currency": "CNY",
       "market_state": "UNKNOWN"
     }
