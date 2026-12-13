@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-12T23:28:45.341356+00:00",
-  "total": 11,
+  "last_updated": "2026-12-13T10:39:22.253248+00:00",
+  "total": 10,
   "articles": [
+    {
+      "id": "d65af5288e83",
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "summary": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "published": "2026-12-13T10:01:00+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international"
+    },
+    {
+      "id": "a173abcd0e6e",
+      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+      "summary": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+      "published": "2026-12-13T02:46:00+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business"
+    },
     {
       "id": "58dfae15a285",
       "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
@@ -11,8 +33,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普预计将在G20峰会上签署越南贸易协议并与中国习近平会晤"
+      "source_category": "business"
     },
     {
       "id": "bc6e40b19026",
@@ -23,8 +44,7 @@
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "Anduril首席执行官表示美国必须扩大武器生产规模"
+      "source_category": "business"
     },
     {
       "id": "c7e950b6c8b2",
@@ -35,8 +55,7 @@
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "鲁比奥和万斯探索特朗普之外的政治道路"
+      "source_category": "business"
     },
     {
       "id": "52feb7fa8781",
@@ -47,44 +66,7 @@
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普与习近平的会晤将成为迈阿密G20峰会的主导话题"
-    },
-    {
-      "id": "43eb4429dff2",
-      "title": "Congress Faces Year-End Fight Over Defense and Nvidia",
-      "summary": "Bloomberg News congressional reporter Erik Wasson and Justice Department reporter Chris Strohm join Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss the Senate’s passage of a short-term funding bill avoiding a shut down and the legislative battles facing Congress before year-end. They also examine the investigation into alleged smuggling of Nvidia chips to China, Commerce Secretary Howard Lutnick’s upcoming congressional testimony and Democrats’ plans to increase oversight of the Trump administration. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
-      "published": "2026-12-12T14:07:47+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "国会面临年终国防和英伟达之争"
-    },
-    {
-      "id": "4a58a1b15fca",
-      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-      "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
-      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-      "published": "2026-12-11T16:44:01+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普政府加紧施压古巴领导层流亡海外"
-    },
-    {
-      "id": "c6c63b611dc9",
-      "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-      "summary": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-      "published": "2026-12-11T07:48:07+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "习近平的王牌：与总统搞好关系，无视华盛顿"
+      "source_category": "business"
     },
     {
       "id": "50b1bc26ab32",
@@ -95,8 +77,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "source_category": "chinese_official"
     },
     {
       "id": "2c9f49adac2e",
@@ -107,8 +88,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "source_category": "chinese_official"
     },
     {
       "id": "28925d7651b5",
@@ -119,8 +99,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
