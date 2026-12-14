@@ -1,7 +1,62 @@
 {
-  "last_updated": "2026-12-13T10:39:22.253248+00:00",
-  "total": 10,
+  "last_updated": "2026-12-14T02:50:12.351078+00:00",
+  "total": 11,
   "articles": [
+    {
+      "id": "5dda898b6352",
+      "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits",
+      "summary": "Chinese President Xi Jinping held his first talks with European Union leaders in over a year ahead of the Group of 20 summit in Florida, beginning the first round of diplomacy hours after arriving in the US for events that will include a private meal with Donald Trump.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
+      "published": "2026-12-14T00:07:44+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business"
+    },
+    {
+      "id": "8b7ca7efeb2a",
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "published": "2026-12-13T22:44:26+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international"
+    },
+    {
+      "id": "6b183fc4e08c",
+      "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+      "summary": "Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico, but no one-on-one set with Trump.",
+      "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+      "published": "2026-12-13T22:29:02+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international"
+    },
+    {
+      "id": "26bf4e9c4473",
+      "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
+      "summary": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
+      "published": "2026-12-13T20:01:01+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business"
+    },
+    {
+      "id": "313b03dac18c",
+      "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+      "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+      "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+      "published": "2026-12-13T14:00:07+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business"
+    },
     {
       "id": "d65af5288e83",
       "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
@@ -14,17 +69,6 @@
       "source_category": "international"
     },
     {
-      "id": "a173abcd0e6e",
-      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
-      "summary": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
-      "published": "2026-12-13T02:46:00+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
       "id": "58dfae15a285",
       "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
       "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
@@ -32,39 +76,6 @@
       "published": "2026-12-12T20:28:14+00:00",
       "source": "CNBC",
       "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "bc6e40b19026",
-      "title": "Anduril CEO Says US Must Scale Up Weapons Production",
-      "summary": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s proposed $1.5 trillion defense budget, Anduril’s revenue growth to about $4.5 billion this year and why the company is in no rush to pursue an IPO. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
-      "published": "2026-12-12T15:50:16+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "c7e950b6c8b2",
-      "title": "Rubio and Vance Navigate Political Paths Beyond Trump",
-      "summary": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and Secretary of State Marco Rubio are positioning themselves ahead of the 2028 presidential election. Mason also examines their differing approaches to the Nvidia controversy and prospects for progress on US trade negotiations with China, Canada and Mexico. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-12/rubio-and-vance-navigate-political-paths-beyond-trump-video",
-      "published": "2026-12-12T15:42:56+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "52feb7fa8781",
-      "title": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
-      "summary": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls and the US-China trade truce could shape talks between Presidents Donald Trump and Xi Jinping. Parker also examines diplomatic tensions over Russia’s participation and prospects for US trade agreements with Canada and Mexico. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-12/trump-xi-meeting-set-to-dominate-miami-g-20-summit-video",
-      "published": "2026-12-12T15:38:32+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
       "source_lang": "en",
       "source_category": "business"
     },
