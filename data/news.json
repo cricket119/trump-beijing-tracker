@@ -1,72 +1,102 @@
 {
-  "last_updated": "2026-12-14T02:50:12.351078+00:00",
-  "total": 11,
+  "last_updated": "2026-12-14T20:09:53.258359+00:00",
+  "total": 13,
   "articles": [
     {
-      "id": "5dda898b6352",
-      "title": "Xi Kicks Off G20 Diplomacy With EU, Merz Talks as Trump Awaits",
-      "summary": "Chinese President Xi Jinping held his first talks with European Union leaders in over a year ahead of the Group of 20 summit in Florida, beginning the first round of diplomacy hours after arriving in the US for events that will include a private meal with Donald Trump.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
-      "published": "2026-12-14T00:07:44+00:00",
+      "id": "88662d8c505f",
+      "title": "Trump-Xi summit may buy time but deeper tensions threaten 2027",
+      "summary": "",
+      "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-may-buy-time-but-deeper-tensions-threaten-2027",
+      "published": "2026-12-14T20:10:07.724619+00:00",
+      "source": "Nikkei Asia",
+      "source_color": "#E60012",
+      "source_lang": "en",
+      "source_category": "asia",
+      "title_zh": "特朗普-习近平峰会可能争取到时间，但更深层次的紧张局势将威胁到 2027 年"
+    },
+    {
+      "id": "05d5bb5b2bb1",
+      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+      "summary": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "published": "2026-12-14T19:56:57+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "G20实时快讯：普京在峰会上发表讲话，乌克兰战争问题上分歧凸显"
+    },
+    {
+      "id": "944993fcad58",
+      "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
+      "summary": "Doug Rediker, managing partner at advisory firm International Capital Strategy and a former US representative at the IMF, talked about G20 expectations, AI and Russia’s war with Ukraine. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins",
+      "published": "2026-12-14T19:17:19+00:00",
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "G20峰会开幕之际，特朗普与习近平在关税问题上存在分歧"
     },
     {
-      "id": "8b7ca7efeb2a",
-      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "id": "8357eb042288",
+      "title": "G20 Summit Brings World Leaders to Trump's Florida Resort",
+      "summary": "US President Donald Trump kicked off the G20 at his Florida resort Monday, welcoming leaders, including Xi Jinping, Sanae Takaichi and Narendra Modi. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video",
+      "published": "2026-12-14T18:23:56+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "G20峰会将世界各国领导人带到特朗普的佛罗里达度假村"
+    },
+    {
+      "id": "65b6f22c503f",
+      "title": "World Leaders Are in Florida for the G20 Summit",
+      "summary": "Leaders including Donald Trump, Xi Jinping, Sanae Takaichi and Narendra Modi have gathered for the G20 in Florida. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/world-leaders-are-in-florida-for-the-g20-summit-video",
+      "published": "2026-12-14T17:09:00+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "世界各国领导人齐聚佛罗里达州，出席G20峰会"
+    },
+    {
+      "id": "68eb3ea009a1",
+      "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
       "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
       "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "published": "2026-12-13T22:44:26+00:00",
+      "published": "2026-12-14T15:25:22+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international"
+      "source_category": "international",
+      "title_zh": "稀土短缺加大了特朗普与习近平会晤的赌注"
     },
     {
-      "id": "6b183fc4e08c",
-      "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
-      "summary": "Brazil’s Lula has confirmed talks with China and a trilateral with Canada and Mexico, but no one-on-one set with Trump.",
-      "link": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
-      "published": "2026-12-13T22:29:02+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international"
-    },
-    {
-      "id": "26bf4e9c4473",
-      "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
-      "summary": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
-      "published": "2026-12-13T20:01:01+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "313b03dac18c",
-      "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-      "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
-      "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-      "published": "2026-12-13T14:00:07+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "d65af5288e83",
-      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
-      "summary": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+      "id": "e1af0ac60cf7",
+      "title": "Families of Detained Scholars in China Look to Trump",
+      "summary": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
       "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-      "published": "2026-12-13T10:01:00+00:00",
+      "published": "2026-12-14T15:06:15+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international"
+      "source_category": "international",
+      "title_zh": "中国被拘留学者的家属寄望于特朗普"
+    },
+    {
+      "id": "79dfe39b316e",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+      "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
+      "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "published": "2026-12-14T14:32:45+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "对英伟达AI芯片至关重要的公司ASML陷入出口管制争端，该争端将提交至特朗普出席的G20峰会"
     },
     {
       "id": "58dfae15a285",
@@ -77,7 +107,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "特朗普预计将在G20峰会上签署越南贸易协议并与中国习近平会晤"
     },
     {
       "id": "50b1bc26ab32",
@@ -88,7 +119,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
