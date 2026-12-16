@@ -1,90 +1,83 @@
 {
-  "last_updated": "2026-12-15T17:26:34.127976+00:00",
-  "total": 14,
+  "last_updated": "2026-12-16T09:00:58.638105+00:00",
+  "total": 13,
   "articles": [
     {
-      "id": "88662d8c505f",
-      "title": "Trump-Xi summit may buy time but deeper tensions threaten 2027",
+      "id": "99e132f7400a",
+      "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
       "summary": "",
-      "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-may-buy-time-but-deeper-tensions-threaten-2027",
-      "published": "2026-12-15T17:26:47.478427+00:00",
+      "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
+      "published": "2026-12-16T09:01:11.474090+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "特朗普-习近平峰会可能争取到时间，但更深层次的紧张局势将威胁到2027年"
+      "source_category": "asia"
     },
     {
-      "id": "3f2e6d3ab7ff",
-      "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
-      "summary": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+      "id": "5b8a7310a3c9",
+      "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+      "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "published": "2026-12-15T17:26:22+00:00",
+      "published": "2026-12-16T08:48:18+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "G20实时快讯：能源和人工智能成为峰会最后一日的焦点"
+      "source_category": "international"
     },
     {
-      "id": "eb38001c0d8d",
-      "title": "Trump Hails 'Trump Route' as Canada, Mexico Pivot Away",
-      "summary": "President Trump announced Kazakhstan and Uzbekistan are pledging $350 million for a central Asian trade route, broadening a more limited initiative designed to promote peace through cooperation on minerals development and energy. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-15/trump-hails-trump-route-as-canada-mexico-pivot-away-video",
-      "published": "2026-12-15T16:39:34+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
+      "id": "bc8894381246",
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published": "2026-12-16T07:58:06+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普赞扬“特朗普路线”，加拿大和墨西哥则转向他方"
+      "source_category": "business"
     },
     {
-      "id": "a60c9b3a96d6",
-      "title": "Trump-Xi bonhomie conceals deep US-China tensions",
-      "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
-      "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-      "published": "2026-12-15T16:04:23+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普与习近平的友好关系掩盖了中美之间深刻的紧张关系"
-    },
-    {
-      "id": "03807fc1a2cf",
-      "title": "G20 summit live: Trump–Xi talks among Day 2 highlights",
-      "summary": "Trump and Xi will meet for ⁠⁠trade talks and a private dinner on Tuesday, their fourth meeting this year.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
-      "published": "2026-12-15T13:57:49+00:00",
+      "id": "76ace592f5f3",
+      "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+      "summary": "US president takes centre stage in G20 photo, flanked by Chinas Xi and Turkiyes Erdogan.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+      "published": "2026-12-16T07:24:57+00:00",
       "source": "Al Jazeera",
       "source_color": "#009B77",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "G20峰会直播：特朗普与习近平的会谈是第二天的亮点之一"
+      "source_category": "international"
     },
     {
-      "id": "414d05ed4b4b",
-      "title": "Whoever masters AI phobia will succeed Trump",
-      "summary": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology",
-      "link": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
-      "published": "2026-12-15T12:03:27+00:00",
+      "id": "a267693672d5",
+      "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
+      "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
+      "published": "2026-12-16T07:12:40+00:00",
       "source": "Financial Times",
       "source_color": "#C7A000",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "谁能克服对人工智能的恐惧，谁就能接替特朗普。"
+      "source_category": "business"
     },
     {
-      "id": "394000c590d1",
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T08:47:52+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
+      "id": "733376e13eca",
+      "title": "Trump-Xi Talks Yield Little Progress on Trade & AI",
+      "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
+      "published": "2026-12-16T07:05:21+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普和习近平今年第四次会晤，有哪些利害关系？"
+      "source_category": "business"
+    },
+    {
+      "id": "8161394e7541",
+      "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
+      "summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Hong Kong with Haidi Stroud-Watts and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
+      "published": "2026-12-16T05:35:09+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business"
     },
     {
       "id": "222eb2ae51a6",
@@ -95,8 +88,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "CNBC的《中国连线》通讯：特朗普和习近平尚未解决稀土问题"
+      "source_category": "business"
     },
     {
       "id": "68eb3ea009a1",
@@ -107,20 +99,7 @@
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "稀土短缺加大了特朗普与习近平会晤的赌注"
-    },
-    {
-      "id": "e1af0ac60cf7",
-      "title": "Families of Detained Scholars in China Look to Trump",
-      "summary": "President Trump and Xi Jinping will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on seemingly flimsy charges.",
-      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-      "published": "2026-12-14T15:06:15+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "被拘留的中国学者的家属寄望于特朗普"
+      "source_category": "international"
     },
     {
       "id": "50b1bc26ab32",
