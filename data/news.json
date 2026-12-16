@@ -1,28 +1,18 @@
 {
-  "last_updated": "2026-12-16T09:00:58.638105+00:00",
-  "total": 13,
+  "last_updated": "2026-12-16T20:31:28.662163+00:00",
+  "total": 7,
   "articles": [
     {
       "id": "99e132f7400a",
       "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
       "summary": "",
       "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
-      "published": "2026-12-16T09:01:11.474090+00:00",
+      "published": "2026-12-16T20:31:41.714873+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
-      "source_category": "asia"
-    },
-    {
-      "id": "5b8a7310a3c9",
-      "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-      "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "published": "2026-12-16T08:48:18+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international"
+      "source_category": "asia",
+      "title_zh": "中国称，特朗普和习近平在年终峰会上承诺开展芯片合作"
     },
     {
       "id": "bc8894381246",
@@ -33,73 +23,20 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "新华社称，特朗普向习近平表示美国愿意向中国出口更多芯片"
     },
     {
-      "id": "76ace592f5f3",
-      "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
-      "summary": "US president takes centre stage in G20 photo, flanked by Chinas Xi and Turkiyes Erdogan.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
-      "published": "2026-12-16T07:24:57+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international"
-    },
-    {
-      "id": "a267693672d5",
-      "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
-      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
-      "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
-      "published": "2026-12-16T07:12:40+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "733376e13eca",
-      "title": "Trump-Xi Talks Yield Little Progress on Trade & AI",
-      "summary": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
-      "published": "2026-12-16T07:05:21+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "8161394e7541",
-      "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
-      "summary": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Hong Kong with Haidi Stroud-Watts and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global markets. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
-      "published": "2026-12-16T05:35:09+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "222eb2ae51a6",
-      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-      "summary": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-      "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-      "published": "2026-12-15T04:43:03+00:00",
+      "id": "2be3fd7a47e8",
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "published": "2026-12-16T02:54:29+00:00",
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "68eb3ea009a1",
-      "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "published": "2026-12-14T15:25:22+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international"
+      "source_category": "business",
+      "title_zh": "特朗普表示，他与习近平谈到了对英伟达首席执行官黄仁勋的指控"
     },
     {
       "id": "50b1bc26ab32",
@@ -110,7 +47,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
     },
     {
       "id": "2c9f49adac2e",
@@ -121,7 +59,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -132,7 +71,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -143,7 +83,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
     }
   ]
 }
