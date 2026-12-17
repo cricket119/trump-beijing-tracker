@@ -1,54 +1,42 @@
 {
-  "last_updated": "2026-12-17T17:24:46.924745+00:00",
-  "total": 8,
+  "last_updated": "2026-12-17T23:14:35.507494+00:00",
+  "total": 7,
   "articles": [
+    {
+      "id": "71307458b7fb",
+      "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
+      "summary": "Bloomberg's Steven Dennis said that the near-unanimous votes from both chambers of Congress to override President Trump's veto reflects a 'big break' between the White House and Republican lawmakers. Dennis said that members of both parties were tough on Commerce Secretary Howard Lutnick as he testified in front of the Senate Banking Committee about Chinese-affiliated companies getting around US export controls, but explained that Lutnick's job isn't truly in danger as long as he has the confidence of President Trump.  (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
+      "published": "2026-12-17T20:42:00+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "埃普斯坦否决案和卢特尼克听证会凸显特朗普与共和党之间的分歧"
+    },
     {
       "id": "a3dede696fed",
       "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
       "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
       "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "published": "2026-12-17T16:18:27+00:00",
+      "published": "2026-12-17T19:58:18+00:00",
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "美国国会通过禁止中国汽车进入美国的法案，并将其提交给特朗普"
+      "title_zh": "美国国会通过禁止中国汽车进入美国的法案，并将其送交特朗普"
     },
     {
-      "id": "a65bdb8747b6",
-      "title": "FirstFT: Trump vetoes bill to release more Epstein files",
-      "summary": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
-      "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
-      "published": "2026-12-17T10:51:44+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
+      "id": "d0a5926aa585",
+      "title": "US House votes to approve Chinese car ban, sends to Trump",
+      "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+      "published": "2026-12-17T19:16:08+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "FirstFT：特朗普否决了公布更多爱泼斯坦档案的法案"
-    },
-    {
-      "id": "f32c09158702",
-      "title": "China signals extension of US trade war truce",
-      "summary": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
-      "link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
-      "published": "2026-12-17T10:04:44+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "中国释放延长中美贸易战休战期的信号"
-    },
-    {
-      "id": "bc8894381246",
-      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-      "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-      "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "published": "2026-12-16T23:48:08+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "新华社称，特朗普向习近平表示美国愿意向中国出口更多芯片"
+      "source_category": "international",
+      "title_zh": "美国众议院投票批准中国汽车禁令，并将该法案提交给特朗普"
     },
     {
       "id": "50b1bc26ab32",
@@ -60,7 +48,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾问题是“核心利益中的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -72,7 +60,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家指出该言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -84,7 +72,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -96,7 +84,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
