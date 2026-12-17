@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:31:28.662163+00:00",
+  "last_updated": "2026-12-17T03:47:46.835463+00:00",
   "total": 7,
   "articles": [
     {
@@ -7,7 +7,7 @@
       "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
       "summary": "",
       "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
-      "published": "2026-12-16T20:31:41.714873+00:00",
+      "published": "2026-12-17T03:48:00.380898+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
@@ -19,7 +19,7 @@
       "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
       "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
       "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-      "published": "2026-12-16T07:58:06+00:00",
+      "published": "2026-12-16T23:48:08+00:00",
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
@@ -36,7 +36,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普表示，他与习近平谈到了对英伟达首席执行官黄仁勋的指控"
+      "title_zh": "特朗普表示，他与习近平谈到了针对英伟达首席执行官黄仁勋的指控。"
     },
     {
       "id": "50b1bc26ab32",
@@ -48,7 +48,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -84,7 +84,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
