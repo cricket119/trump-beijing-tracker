@@ -1,18 +1,42 @@
 {
-  "last_updated": "2026-12-17T10:40:07.788258+00:00",
-  "total": 7,
+  "last_updated": "2026-12-17T17:24:46.924745+00:00",
+  "total": 8,
   "articles": [
     {
-      "id": "99e132f7400a",
-      "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
-      "summary": "",
-      "link": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says",
-      "published": "2026-12-17T10:40:21.560786+00:00",
-      "source": "Nikkei Asia",
-      "source_color": "#E60012",
+      "id": "a3dede696fed",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "published": "2026-12-17T16:18:27+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "中国称，特朗普和习近平在年终峰会上承诺开展芯片合作"
+      "source_category": "business",
+      "title_zh": "美国国会通过禁止中国汽车进入美国的法案，并将其提交给特朗普"
+    },
+    {
+      "id": "a65bdb8747b6",
+      "title": "FirstFT: Trump vetoes bill to release more Epstein files",
+      "summary": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
+      "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+      "published": "2026-12-17T10:51:44+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "FirstFT：特朗普否决了公布更多爱泼斯坦档案的法案"
+    },
+    {
+      "id": "f32c09158702",
+      "title": "China signals extension of US trade war truce",
+      "summary": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
+      "link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+      "published": "2026-12-17T10:04:44+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "中国释放延长中美贸易战休战期的信号"
     },
     {
       "id": "bc8894381246",
@@ -27,18 +51,6 @@
       "title_zh": "新华社称，特朗普向习近平表示美国愿意向中国出口更多芯片"
     },
     {
-      "id": "2be3fd7a47e8",
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-      "published": "2026-12-16T02:54:29+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普表示，他与习近平谈到了针对英伟达首席执行官黄仁勋的指控。"
-    },
-    {
       "id": "50b1bc26ab32",
       "title": "China stresses Taiwan at 'core of core interests' after Xi-Trump call; Room for 'relying on US for independence' illusion will only shrink further: expert",
       "summary": "",
@@ -48,7 +60,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾问题是“核心利益中的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -72,7 +84,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至昔日对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -84,7 +96,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
     }
   ]
 }
