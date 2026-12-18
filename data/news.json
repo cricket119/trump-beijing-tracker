@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-18T03:01:16.956422+00:00",
-  "total": 5,
+  "last_updated": "2026-12-18T10:09:15.761041+00:00",
+  "total": 6,
   "articles": [
+    {
+      "id": "47e68c264e98",
+      "title": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+      "summary": "We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing.\n1. Beijing says Trump offered Xi more chips, affirmed Taiwan stance at private dinner\nDuring a private dinner with Chinese President Xi Jinping lasting more than 2½ hours, US leader Donald Trump signalled that Washington was open to...",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+      "published": "2026-12-18T04:15:08+00:00",
+      "source": "SCMP",
+      "source_color": "#003580",
+      "source_lang": "en",
+      "source_category": "asia",
+      "title_zh": "习近平与特朗普在G20峰会期间的私人晚宴；中国学生的人工智能解题声称：南华早报的7大亮点"
+    },
     {
       "id": "a3dede696fed",
       "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -11,7 +23,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "美国国会通过禁止中国汽车进入美国的法案，并将其提交给特朗普"
     },
     {
       "id": "50b1bc26ab32",
@@ -22,7 +35,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -33,7 +47,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -44,7 +59,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -55,7 +71,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
