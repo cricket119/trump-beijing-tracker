@@ -1,19 +1,7 @@
 {
-  "last_updated": "2026-12-17T23:14:35.507494+00:00",
-  "total": 7,
+  "last_updated": "2026-12-18T03:01:16.956422+00:00",
+  "total": 5,
   "articles": [
-    {
-      "id": "71307458b7fb",
-      "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
-      "summary": "Bloomberg's Steven Dennis said that the near-unanimous votes from both chambers of Congress to override President Trump's veto reflects a 'big break' between the White House and Republican lawmakers. Dennis said that members of both parties were tough on Commerce Secretary Howard Lutnick as he testified in front of the Senate Banking Committee about Chinese-affiliated companies getting around US export controls, but explained that Lutnick's job isn't truly in danger as long as he has the confidence of President Trump.  (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
-      "published": "2026-12-17T20:42:00+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "埃普斯坦否决案和卢特尼克听证会凸显特朗普与共和党之间的分歧"
-    },
     {
       "id": "a3dede696fed",
       "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -23,20 +11,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "美国国会通过禁止中国汽车进入美国的法案，并将其送交特朗普"
-    },
-    {
-      "id": "d0a5926aa585",
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
-      "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-      "published": "2026-12-17T19:16:08+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "美国众议院投票批准中国汽车禁令，并将该法案提交给特朗普"
+      "source_category": "business"
     },
     {
       "id": "50b1bc26ab32",
@@ -47,8 +22,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "source_category": "chinese_official"
     },
     {
       "id": "2c9f49adac2e",
@@ -59,8 +33,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家指出该言论“单方面”，印度方面未予确认。"
+      "source_category": "chinese_official"
     },
     {
       "id": "28925d7651b5",
@@ -71,8 +44,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
@@ -83,8 +55,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
+      "source_category": "business"
     }
   ]
 }
