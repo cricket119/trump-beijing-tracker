@@ -1,18 +1,30 @@
 {
-  "last_updated": "2026-12-23T18:21:41.133648+00:00",
-  "total": 9,
+  "last_updated": "2026-12-23T23:53:46.171844+00:00",
+  "total": 10,
   "articles": [
     {
-      "id": "adc88afe46ed",
-      "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
-      "summary": "A large foreign investment in US President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
-      "published": "2026-12-23T17:37:48+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
+      "id": "4dbf71db0f81",
+      "title": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
+      "summary": "",
+      "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
+      "published": "2026-12-23T23:53:59.629379+00:00",
+      "source": "Nikkei Asia",
+      "source_color": "#E60012",
+      "source_lang": "en",
+      "source_category": "asia",
+      "title_zh": "分析：习近平与特朗普的蜜月期考验着台湾的外交决心"
+    },
+    {
+      "id": "bedfc4d4725d",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "published": "2026-12-23T22:12:49+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "在民主党即将接管之际，阿联酋退出与特朗普有关的加密货币持股"
+      "title_zh": "美国和中国将贸易休战延长六个月，同时特朗普正在考虑人工智能芯片出口法案"
     },
     {
       "id": "85c76d7ad6d8",
@@ -36,7 +48,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普未就签署人工智能芯片出口管制法案表态"
+      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
     },
     {
       "id": "7c32ac723c9f",
@@ -60,7 +72,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "据报道，特朗普警告称，对人工智能芯片的出口限制可能引发“大规模贸易战”"
+      "title_zh": "据报道，特朗普警告称，限制人工智能芯片出口可能引发“大规模贸易战”"
     },
     {
       "id": "50b1bc26ab32",
@@ -72,7 +84,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益中的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
