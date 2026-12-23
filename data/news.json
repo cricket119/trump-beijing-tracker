@@ -1,18 +1,66 @@
 {
-  "last_updated": "2026-12-23T11:01:14.518269+00:00",
-  "total": 5,
+  "last_updated": "2026-12-23T18:21:41.133648+00:00",
+  "total": 9,
   "articles": [
+    {
+      "id": "adc88afe46ed",
+      "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
+      "summary": "A large foreign investment in US President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
+      "published": "2026-12-23T17:37:48+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "在民主党即将接管之际，阿联酋退出与特朗普有关的加密货币持股"
+    },
+    {
+      "id": "85c76d7ad6d8",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "2026-12-23T16:40:33+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
+    },
     {
       "id": "986c618d5efa",
       "title": "Trump leaves open whether he’ll sign AI chip export control bill",
       "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
       "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "published": "2026-12-22T22:38:03+00:00",
+      "published": "2026-12-23T16:04:16+00:00",
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
+      "title_zh": "特朗普未就签署人工智能芯片出口管制法案表态"
+    },
+    {
+      "id": "7c32ac723c9f",
+      "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+      "summary": "Investors are anticipating Trump's final decision on a chip export bill, as a report emerges of possible retaliation measures from China.",
+      "link": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+      "published": "2026-12-23T11:12:49+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制令正等待特朗普的决定"
+    },
+    {
+      "id": "dc39fc7e053f",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+      "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "published": "2026-12-23T11:06:44+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "据报道，特朗普警告称，对人工智能芯片的出口限制可能引发“大规模贸易战”"
     },
     {
       "id": "50b1bc26ab32",
