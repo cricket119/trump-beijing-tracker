@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-22T21:08:54.982318+00:00",
-  "total": 5,
+  "last_updated": "2026-12-23T03:54:42.081400+00:00",
+  "total": 6,
   "articles": [
+    {
+      "id": "986c618d5efa",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "published": "2026-12-22T22:38:03+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
+    },
     {
       "id": "eae01965427f",
       "title": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
@@ -48,7 +60,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -60,7 +72,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
     }
   ]
 }
