@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T03:54:42.081400+00:00",
-  "total": 6,
+  "last_updated": "2026-12-23T11:01:14.518269+00:00",
+  "total": 5,
   "articles": [
     {
       "id": "986c618d5efa",
@@ -13,18 +13,6 @@
       "source_lang": "en",
       "source_category": "business",
       "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
-    },
-    {
-      "id": "eae01965427f",
-      "title": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
-      "summary": "Also in today’s newsletter, Congress cracks down on AI chip exports to China",
-      "link": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1",
-      "published": "2026-12-22T14:00:02+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "艾森科特将在担任以色列总理后的首次外访中与特朗普会晤"
     },
     {
       "id": "50b1bc26ab32",
@@ -72,7 +60,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
