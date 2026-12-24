@@ -1,18 +1,42 @@
 {
-  "last_updated": "2026-12-23T23:53:46.171844+00:00",
-  "total": 10,
+  "last_updated": "2026-12-24T03:58:10.535277+00:00",
+  "total": 12,
   "articles": [
     {
       "id": "4dbf71db0f81",
       "title": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
       "summary": "",
       "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
-      "published": "2026-12-23T23:53:59.629379+00:00",
+      "published": "2026-12-24T03:58:22.869032+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
       "source_category": "asia",
       "title_zh": "分析：习近平与特朗普的蜜月期考验着台湾的外交决心"
+    },
+    {
+      "id": "1557d50df256",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T00:39:29+00:00",
+      "source": "BBC",
+      "source_color": "#BB1919",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "美国和中国同意将贸易休战延长六个月"
+    },
+    {
+      "id": "bfb0b04fb04e",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "published": "2026-12-24T00:30:20+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普政府表示，美国和中国将贸易休战延长6个月"
     },
     {
       "id": "bedfc4d4725d",
@@ -84,7 +108,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益中的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -107,8 +131,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
@@ -119,8 +142,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
+      "source_category": "business"
     }
   ]
 }
