@@ -1,18 +1,30 @@
 {
-  "last_updated": "2026-12-24T18:00:53.836365+00:00",
-  "total": 11,
+  "last_updated": "2026-12-24T23:49:44.487143+00:00",
+  "total": 12,
   "articles": [
     {
       "id": "4dbf71db0f81",
       "title": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
       "summary": "",
       "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
-      "published": "2026-12-24T18:01:09.589494+00:00",
+      "published": "2026-12-24T23:49:56.636524+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
       "source_category": "asia",
       "title_zh": "分析：习近平与特朗普的蜜月期考验着台湾的外交决心"
+    },
+    {
+      "id": "8bf7ae644a33",
+      "title": "Trump set to impose export controls on AI chips to China",
+      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "published": "2026-12-24T22:09:34+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普将对销往中国的AI芯片实施出口管制"
     },
     {
       "id": "1557d50df256",
@@ -27,6 +39,18 @@
       "title_zh": "美国和中国同意将贸易休战延长六个月"
     },
     {
+      "id": "4903f79d3663",
+      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
+      "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+      "published": "2026-12-24T03:02:48+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普承诺签署芯片限制法案，稀土股反弹"
+    },
+    {
       "id": "bedfc4d4725d",
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
@@ -36,19 +60,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "美国和中国将贸易休战延长六个月，特朗普正在考虑人工智能芯片出口法案"
-    },
-    {
-      "id": "85c76d7ad6d8",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "published": "2026-12-23T16:40:33+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
+      "title_zh": "美国和中国将贸易休战延长六个月，同时特朗普正在考虑人工智能芯片出口法案"
     },
     {
       "id": "986c618d5efa",
@@ -72,7 +84,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制措施正等待特朗普的决定。"
+      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制令正等待特朗普的决定"
     },
     {
       "id": "dc39fc7e053f",
@@ -119,8 +131,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京释放信号，表示愿意与特朗普的团队进行对话，即使是与老对手。"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
