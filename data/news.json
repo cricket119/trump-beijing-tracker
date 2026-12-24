@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T03:58:10.535277+00:00",
+  "last_updated": "2026-12-24T11:09:27.189117+00:00",
   "total": 12,
   "articles": [
     {
@@ -7,7 +7,7 @@
       "title": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
       "summary": "",
       "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
-      "published": "2026-12-24T03:58:22.869032+00:00",
+      "published": "2026-12-24T11:09:39.619764+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
@@ -15,28 +15,28 @@
       "title_zh": "分析：习近平与特朗普的蜜月期考验着台湾的外交决心"
     },
     {
+      "id": "86ceffa38543",
+      "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+      "summary": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in the Gulf, pause for lunch in Hong Kong, or start your day in London or Johannesburg.     (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
+      "published": "2026-12-24T07:05:37+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "中美延长贸易休战，阿联酋退出与特朗普有关的加密货币投资"
+    },
+    {
       "id": "1557d50df256",
       "title": "US and China agree to extend trade truce by six months",
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T00:39:29+00:00",
+      "published": "2026-12-24T04:50:47+00:00",
       "source": "BBC",
       "source_color": "#BB1919",
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "美国和中国同意将贸易休战延长六个月"
-    },
-    {
-      "id": "bfb0b04fb04e",
-      "title": "US and China extend trade truce by 6 months, Trump administration says",
-      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
-      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "published": "2026-12-24T00:30:20+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普政府表示，美国和中国将贸易休战延长6个月"
     },
     {
       "id": "bedfc4d4725d",
@@ -84,7 +84,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制令正等待特朗普的决定"
+      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制措施正等待特朗普的决定"
     },
     {
       "id": "dc39fc7e053f",
@@ -108,7 +108,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾问题是“核心利益中的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
