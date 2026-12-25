@@ -1,18 +1,17 @@
 {
-  "last_updated": "2026-12-25T11:12:39.854978+00:00",
+  "last_updated": "2026-12-25T18:01:10.922091+00:00",
   "total": 14,
   "articles": [
     {
-      "id": "4dbf71db0f81",
-      "title": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
-      "summary": "",
-      "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
-      "published": "2026-12-25T11:12:55.417260+00:00",
-      "source": "Nikkei Asia",
-      "source_color": "#E60012",
+      "id": "60c89d6a725c",
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:01:20+00:00",
+      "source": "BBC",
+      "source_color": "#BB1919",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "分析：习近平与特朗普的蜜月期考验着台湾的外交决心"
+      "source_category": "international"
     },
     {
       "id": "f31f912837ce",
@@ -23,20 +22,7 @@
       "source": "Al Jazeera",
       "source_color": "#009B77",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普即将签署旨在对中国实施人工智能芯片限制的法案：我们所了解的情况"
-    },
-    {
-      "id": "f22d12273ba2",
-      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-      "summary": "Beijings embassy warns of resolute countermeasures as Trump says he will sign a bill curbing AI chip sales to China.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-      "published": "2026-12-25T04:52:42+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普将签署芯片出口法案，中国指责美国将贸易“武器化”"
+      "source_category": "international"
     },
     {
       "id": "8bf7ae644a33",
@@ -47,8 +33,7 @@
       "source": "Financial Times",
       "source_color": "#C7A000",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普将对销往中国的AI芯片实施出口管制"
+      "source_category": "business"
     },
     {
       "id": "1557d50df256",
@@ -59,8 +44,7 @@
       "source": "BBC",
       "source_color": "#BB1919",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "中美同意将贸易休战延长六个月"
+      "source_category": "international"
     },
     {
       "id": "4903f79d3663",
@@ -71,8 +55,7 @@
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "随着特朗普承诺签署芯片限制法案，稀土板块股票出现反弹"
+      "source_category": "business"
     },
     {
       "id": "bedfc4d4725d",
@@ -83,8 +66,18 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "美国和中国将贸易休战延长六个月，同时特朗普正在考虑人工智能芯片出口法案"
+      "source_category": "business"
+    },
+    {
+      "id": "85c76d7ad6d8",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "2026-12-23T16:40:33+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business"
     },
     {
       "id": "986c618d5efa",
@@ -95,8 +88,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
+      "source_category": "business"
     },
     {
       "id": "7c32ac723c9f",
@@ -107,8 +99,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制措施正等待特朗普的决定"
+      "source_category": "business"
     },
     {
       "id": "dc39fc7e053f",
@@ -119,8 +110,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "据报道，特朗普警告称，限制人工智能芯片出口可能引发“大规模贸易战”"
+      "source_category": "business"
     },
     {
       "id": "50b1bc26ab32",
