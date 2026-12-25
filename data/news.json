@@ -1,18 +1,42 @@
 {
-  "last_updated": "2026-12-25T03:44:18.578577+00:00",
-  "total": 12,
+  "last_updated": "2026-12-25T11:12:39.854978+00:00",
+  "total": 14,
   "articles": [
     {
       "id": "4dbf71db0f81",
       "title": "Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve",
       "summary": "",
       "link": "https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve",
-      "published": "2026-12-25T03:44:32.469120+00:00",
+      "published": "2026-12-25T11:12:55.417260+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
       "source_category": "asia",
       "title_zh": "分析：习近平与特朗普的蜜月期考验着台湾的外交决心"
+    },
+    {
+      "id": "f31f912837ce",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "published": "2026-12-25T08:54:51+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普即将签署旨在对中国实施人工智能芯片限制的法案：我们所了解的情况"
+    },
+    {
+      "id": "f22d12273ba2",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "summary": "Beijings embassy warns of resolute countermeasures as Trump says he will sign a bill curbing AI chip sales to China.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "published": "2026-12-25T04:52:42+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普将签署芯片出口法案，中国指责美国将贸易“武器化”"
     },
     {
       "id": "8bf7ae644a33",
@@ -48,7 +72,7 @@
       "source_color": "#1976D2",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普誓言签署芯片限制法案，稀土股反弹"
+      "title_zh": "随着特朗普承诺签署芯片限制法案，稀土板块股票出现反弹"
     },
     {
       "id": "bedfc4d4725d",
@@ -107,8 +131,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "source_category": "chinese_official"
     },
     {
       "id": "2c9f49adac2e",
@@ -119,8 +142,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "source_category": "chinese_official"
     },
     {
       "id": "28925d7651b5",
