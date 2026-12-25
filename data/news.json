@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-25T18:01:10.922091+00:00",
-  "total": 14,
+  "last_updated": "2026-12-25T23:36:54.352695+00:00",
+  "total": 11,
   "articles": [
+    {
+      "id": "c0e85c133e80",
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+      "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "published": "2026-12-25T18:18:55+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "中国警告称，美国的芯片管制将对供应链造成“巨大冲击”"
+    },
     {
       "id": "60c89d6a725c",
       "title": "China warns of global economic chaos over US chip law",
@@ -11,51 +23,8 @@
       "source": "BBC",
       "source_color": "#BB1919",
       "source_lang": "en",
-      "source_category": "international"
-    },
-    {
-      "id": "f31f912837ce",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-      "published": "2026-12-25T08:54:51+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international"
-    },
-    {
-      "id": "8bf7ae644a33",
-      "title": "Trump set to impose export controls on AI chips to China",
-      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-      "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-      "published": "2026-12-24T22:09:34+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business"
-    },
-    {
-      "id": "1557d50df256",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T14:25:11+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international"
-    },
-    {
-      "id": "4903f79d3663",
-      "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-      "summary": "Rare earth-related stocks reversed steep losses after President Donald Trump said he would sign legislation imposing new restrictions on advanced chip exports, renewing concerns over potential retaliation from China.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-      "published": "2026-12-24T03:02:48+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business"
+      "source_category": "international",
+      "title_zh": "中国就美国芯片法案发出全球经济混乱的警告"
     },
     {
       "id": "bedfc4d4725d",
@@ -66,7 +35,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "美国和中国将贸易休战延长六个月，同时特朗普正在考虑人工智能芯片出口法案"
     },
     {
       "id": "85c76d7ad6d8",
@@ -77,7 +47,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "阿联酋“间谍酋长”在民主党上台前几周放弃了特朗普加密货币的49%股份"
     },
     {
       "id": "986c618d5efa",
@@ -88,7 +59,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
     },
     {
       "id": "7c32ac723c9f",
@@ -99,7 +71,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制令正等待特朗普的决定"
     },
     {
       "id": "dc39fc7e053f",
@@ -110,7 +83,8 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "据报道，特朗普警告称，限制人工智能芯片出口可能引发“大规模贸易战”"
     },
     {
       "id": "50b1bc26ab32",
@@ -121,7 +95,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -132,7 +107,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -143,7 +119,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "北京方面释放出愿意与特朗普的团队（甚至是昔日的对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
