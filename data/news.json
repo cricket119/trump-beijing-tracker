@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-26T17:04:09.633128+00:00",
-  "total": 10,
+  "last_updated": "2026-12-26T23:12:41.991965+00:00",
+  "total": 12,
   "articles": [
+    {
+      "id": "49e3ff007c83",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "published": "2026-12-26T20:47:28+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "墨西哥宣布在太平洋沿岸缉获1.2吨可卡因"
+    },
+    {
+      "id": "e66b7c5489b2",
+      "title": "Can the US block China’s access to AI chips?",
+      "summary": "Trump says he will sign a bill tightening export controls.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "published": "2026-12-26T19:04:00+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "美国能否阻止中国获得人工智能芯片？"
+    },
     {
       "id": "c22ce9955bba",
       "title": "China dominates DR Congo mining despite US drive for share of spoils",
@@ -84,7 +108,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -107,8 +131,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
@@ -119,8 +142,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "source_category": "business"
     }
   ]
 }
