@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T10:42:07.695902+00:00",
-  "total": 11,
+  "last_updated": "2026-12-26T17:04:09.633128+00:00",
+  "total": 10,
   "articles": [
     {
       "id": "c22ce9955bba",
@@ -72,19 +72,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普未就签署人工智能芯片出口管制法案表态"
-    },
-    {
-      "id": "7c32ac723c9f",
-      "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
-      "summary": "Investors are anticipating Trump's final decision on a chip export bill, as a report emerges of possible retaliation measures from China.",
-      "link": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
-      "published": "2026-12-23T11:12:49+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制令正等待特朗普的决定"
+      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
     },
     {
       "id": "50b1bc26ab32",
@@ -96,7 +84,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
     },
     {
       "id": "2c9f49adac2e",
@@ -108,7 +96,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家指出该言论“单方面”，印度方面未予确认。"
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -131,7 +119,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
     }
   ]
 }
