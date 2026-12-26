@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-26T03:42:13.313296+00:00",
+  "last_updated": "2026-12-26T10:42:07.695902+00:00",
   "total": 11,
   "articles": [
+    {
+      "id": "c22ce9955bba",
+      "title": "China dominates DR Congo mining despite US drive for share of spoils",
+      "summary": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+      "link": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+      "published": "2026-12-26T05:00:19+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "尽管美国力争分一杯羹，但中国仍主导着刚果（金）的采矿业"
+    },
     {
       "id": "c0e85c133e80",
       "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
@@ -75,18 +87,6 @@
       "title_zh": "据报道，中国正在考虑采取报复措施，人工智能芯片限制令正等待特朗普的决定"
     },
     {
-      "id": "dc39fc7e053f",
-      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-      "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
-      "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-      "published": "2026-12-23T11:06:44+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "据报道，特朗普警告称，限制人工智能芯片出口可能引发“大规模贸易战”"
-    },
-    {
       "id": "50b1bc26ab32",
       "title": "China stresses Taiwan at 'core of core interests' after Xi-Trump call; Room for 'relying on US for independence' illusion will only shrink further: expert",
       "summary": "",
@@ -108,7 +108,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家指出该言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -120,7 +120,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
