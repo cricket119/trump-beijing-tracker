@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-27T17:35:52.957375+00:00",
+  "last_updated": "2026-12-27T23:22:13.783587+00:00",
   "total": 7,
   "articles": [
+    {
+      "id": "f4c6263fdfe3",
+      "title": "Trump says China export controls bill will become law without his signature",
+      "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+      "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "published": "2026-12-27T22:18:51+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普表示，中国出口管制法案无需其签署即可成为法律"
+    },
     {
       "id": "bedfc4d4725d",
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -25,18 +37,6 @@
       "source_lang": "en",
       "source_category": "business",
       "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
-    },
-    {
-      "id": "986c618d5efa",
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "published": "2026-12-23T16:04:16+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
     },
     {
       "id": "50b1bc26ab32",
