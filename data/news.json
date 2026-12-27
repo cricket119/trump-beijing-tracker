@@ -1,19 +1,7 @@
 {
-  "last_updated": "2026-12-27T10:47:47.184961+00:00",
-  "total": 8,
+  "last_updated": "2026-12-27T17:35:52.957375+00:00",
+  "total": 7,
   "articles": [
-    {
-      "id": "60c89d6a725c",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T14:01:20+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "中国就美国芯片法案发出全球经济混乱的警告"
-    },
     {
       "id": "bedfc4d4725d",
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -48,7 +36,7 @@
       "source_color": "#005594",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普未就签署人工智能芯片出口管制法案表态"
+      "title_zh": "特朗普未明确表态是否会签署人工智能芯片出口管制法案"
     },
     {
       "id": "50b1bc26ab32",
