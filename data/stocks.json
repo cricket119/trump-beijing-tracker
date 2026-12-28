@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T03:46:11.476548+00:00",
+  "last_updated": "2026-12-28T12:38:02.719475+00:00",
   "stocks": [
     {
       "symbol": "TSLA",
@@ -184,10 +184,10 @@
       "symbol": "000001.SS",
       "name": "上证综指",
       "region": "CN",
-      "price": 3554.363,
+      "price": 3553.6697,
       "prev_close": 3603.057,
-      "change": -48.694,
-      "change_pct": -1.35,
+      "change": -49.3873,
+      "change_pct": -1.37,
       "currency": "CNY",
       "market_state": "UNKNOWN"
     },
@@ -195,10 +195,10 @@
       "symbol": "000300.SS",
       "name": "沪深300",
       "region": "CN",
-      "price": 3898.5947,
+      "price": 3899.9587,
       "prev_close": 3902.8423,
-      "change": -4.2476,
-      "change_pct": -0.11,
+      "change": -2.8836,
+      "change_pct": -0.07,
       "currency": "CNY",
       "market_state": "UNKNOWN"
     },
@@ -206,10 +206,10 @@
       "symbol": "^HSI",
       "name": "恒生指数",
       "region": "HK",
-      "price": 22450.85,
+      "price": 22383.55,
       "prev_close": 22006.64,
-      "change": 444.21,
-      "change_pct": 2.02,
+      "change": 376.91,
+      "change_pct": 1.71,
       "currency": "HKD",
       "market_state": "UNKNOWN"
     },
@@ -217,10 +217,10 @@
       "symbol": "CNY=X",
       "name": "USD/CNY",
       "region": "FX",
-      "price": 6.6834,
+      "price": 6.6719,
       "prev_close": 6.7052,
-      "change": -0.0218,
-      "change_pct": -0.33,
+      "change": -0.0333,
+      "change_pct": -0.5,
       "currency": "CNY",
       "market_state": "UNKNOWN"
     }

@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-28T03:46:11.476548+00:00",
-  "total": 12,
+  "last_updated": "2026-12-28T12:38:02.719475+00:00",
+  "total": 15,
   "articles": [
     {
       "id": "15bf5a43513d",
       "title": "Trump says he will let China chip curb bill become law without signing it",
       "summary": "",
       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
-      "published": "2026-12-28T03:46:23.886341+00:00",
+      "published": "2026-12-28T12:38:14.848518+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
@@ -15,16 +15,76 @@
       "title_zh": "特朗普表示，他将让《中国芯片限制法案》成为法律，但不会签署该法案。"
     },
     {
-      "id": "d5b3467f4807",
-      "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-      "summary": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
-      "published": "2026-12-28T02:45:57+00:00",
+      "id": "61022b7ccc4a",
+      "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+      "summary": "Emerging-market stocks and currencies fell after the US launched a strike on Cuba and President Donald Trump signaled he will let a bill restricting China’s access to AI chips become law, reviving trade tensions.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
+      "published": "2026-12-28T10:54:15+00:00",
       "source": "Bloomberg",
       "source_color": "#1976D2",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普暗示他将允许对中国芯片的限制措施成为法律"
+      "title_zh": "古巴罢工和人工智能芯片限制措施导致新兴市场股市走低"
+    },
+    {
+      "id": "b034ff38459d",
+      "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
+      "summary": "US equity futures slipped after President Donald Trump said he won’t block new legislation that curbs China’s access to artificial-intelligence chips and announced that the US struck a naval shipyard in Cuba.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+      "published": "2026-12-28T09:37:00+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "受中国芯片限制和古巴罢工影响，美国股指期货下跌"
+    },
+    {
+      "id": "33fbb7e62367",
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "summary": "Foreign Ministry insists Taiwans identity is separate to China, emphasising made in Taiwan means made in Taiwan.",
+      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "published": "2026-12-28T09:06:26+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普称台湾是中国的一部分，台湾驳斥其“谬论”"
+    },
+    {
+      "id": "a74234a9205a",
+      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "published": "2026-12-28T08:31:13+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "台湾驳斥特朗普关于该岛是中国一部分的说法"
+    },
+    {
+      "id": "d0319111ac26",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T08:29:23+00:00",
+      "source": "BBC",
+      "source_color": "#BB1919",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普表示，他不会签署对人工智能芯片出口施加严格限制的法案"
+    },
+    {
+      "id": "1dccebbd07d1",
+      "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+      "summary": "",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+      "published": "2026-12-28T07:54:17+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普政府的官员一直在向古巴领导人施压，要求他们流亡海外。"
     },
     {
       "id": "bf36fcc35cbe",
@@ -39,40 +99,16 @@
       "title_zh": "特朗普称美联储是美国的“最危险敌人”，并呼吁降息"
     },
     {
-      "id": "c7530987b079",
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the USs relationship with China.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-      "published": "2026-12-28T00:09:28+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普拒绝签署美国国会限制向中国销售芯片的法案"
-    },
-    {
-      "id": "f4c6263fdfe3",
-      "title": "Trump says China export controls bill will become law without his signature",
-      "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+      "id": "d4b599b51816",
+      "title": "Trump will not sign China export controls bill but says it will become law",
+      "summary": "President reverses pledge to sign legislation, saying it is ‘bad and dangerous’ for the US",
       "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
       "published": "2026-12-27T23:35:47+00:00",
       "source": "Financial Times",
       "source_color": "#C7A000",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普表示，中国出口管制法案将无需其签署即可成为法律"
-    },
-    {
-      "id": "d0319111ac26",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T22:57:46+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普表示，他不会签署对人工智能芯片出口施加严格限制的法案"
+      "title_zh": "特朗普不会签署中国出口管制法案，但表示该法案将成为法律"
     },
     {
       "id": "bedfc4d4725d",
@@ -95,8 +131,7 @@
       "source": "CNBC",
       "source_color": "#005594",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
+      "source_category": "business"
     },
     {
       "id": "50b1bc26ab32",
@@ -107,8 +142,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "source_category": "chinese_official"
     },
     {
       "id": "2c9f49adac2e",
@@ -119,8 +153,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "source_category": "chinese_official"
     },
     {
       "id": "28925d7651b5",
