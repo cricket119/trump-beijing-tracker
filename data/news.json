@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-29T11:48:32.567546+00:00",
-  "total": 8,
+  "last_updated": "2026-12-29T19:19:53.253397+00:00",
+  "total": 12,
   "articles": [
     {
       "id": "15bf5a43513d",
       "title": "Trump says he will let China chip curb bill become law without signing it",
       "summary": "",
       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
-      "published": "2026-12-29T11:48:47.125365+00:00",
+      "published": "2026-12-29T19:20:07.918332+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
@@ -15,16 +15,52 @@
       "title_zh": "特朗普表示，他将让《中国芯片限制法案》成为法律，但不会签署该法案。"
     },
     {
-      "id": "e6d666b3e84f",
-      "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
+      "id": "356d4c4946a1",
+      "title": "Trump’s reckless trifecta of wars of choice",
+      "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
+      "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+      "published": "2026-12-29T17:40:36+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普的三场自选战争，三连败的鲁莽之举"
+    },
+    {
+      "id": "1b9b6af88af1",
+      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
       "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
       "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-      "published": "2026-12-29T10:55:20+00:00",
+      "published": "2026-12-29T16:47:55+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
-      "title_zh": "特朗普对古巴的打击是否会让中国在台湾问题上拥有更多空间？"
+      "title_zh": "特朗普对古巴的打击可能会使中国在台湾问题上更加有恃无恐"
+    },
+    {
+      "id": "652ec346d5cc",
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
+      "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+      "published": "2026-12-29T13:49:17+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普对人工智能芯片限制措施不屑一顾，称台湾是中国的一部分：背后有何原因？"
+    },
+    {
+      "id": "f5e243c457ef",
+      "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
+      "summary": "US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+      "published": "2026-12-29T03:58:23+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "古巴袭击事件引发财政和通胀担忧，美国国债价格下跌"
     },
     {
       "id": "07cab37f7eb2",
@@ -49,6 +85,18 @@
       "source_lang": "en",
       "source_category": "business",
       "title_zh": "特朗普称美联储是美国的“最危险敌人”，并呼吁降息"
+    },
+    {
+      "id": "85c76d7ad6d8",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "2026-12-23T16:40:33+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
     },
     {
       "id": "50b1bc26ab32",
@@ -83,8 +131,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
@@ -95,8 +142,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
+      "source_category": "business"
     }
   ]
 }
