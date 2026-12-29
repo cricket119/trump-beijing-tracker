@@ -1,66 +1,42 @@
 {
-  "last_updated": "2026-12-29T00:20:12.840822+00:00",
-  "total": 14,
+  "last_updated": "2026-12-29T11:48:32.567546+00:00",
+  "total": 8,
   "articles": [
     {
       "id": "15bf5a43513d",
       "title": "Trump says he will let China chip curb bill become law without signing it",
       "summary": "",
       "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
-      "published": "2026-12-29T00:20:25.722528+00:00",
+      "published": "2026-12-29T11:48:47.125365+00:00",
       "source": "Nikkei Asia",
       "source_color": "#E60012",
       "source_lang": "en",
       "source_category": "asia",
-      "title_zh": "特朗普表示，他将让《中国芯片限制法案》成为法律，但不会签署该法案"
+      "title_zh": "特朗普表示，他将让《中国芯片限制法案》成为法律，但不会签署该法案。"
+    },
+    {
+      "id": "e6d666b3e84f",
+      "title": "Could Trump’s Strike on Cuba Give China More Room on Taiwan?",
+      "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+      "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+      "published": "2026-12-29T10:55:20+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普对古巴的打击是否会让中国在台湾问题上拥有更多空间？"
     },
     {
       "id": "07cab37f7eb2",
       "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
       "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
       "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "published": "2026-12-28T22:50:07+00:00",
+      "published": "2026-12-28T22:50:08+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "特朗普关于台湾的言论暗示重大政策转变"
-    },
-    {
-      "id": "a74234a9205a",
-      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-      "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-      "published": "2026-12-28T22:09:52+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "台湾驳斥特朗普关于该岛是中国一部分的说法"
-    },
-    {
-      "id": "1dccebbd07d1",
-      "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
-      "summary": "",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
-      "published": "2026-12-28T22:06:50+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普政府官员一直在向古巴领导人施压，要求他们流亡海外。"
-    },
-    {
-      "id": "188f265c128f",
-      "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
-      "summary": "Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge",
-      "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-      "published": "2026-12-28T21:28:34+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "FirstFT：特朗普对古巴的打击是如何展开的"
     },
     {
       "id": "bf36fcc35cbe",
@@ -75,54 +51,6 @@
       "title_zh": "特朗普称美联储是美国的“最危险敌人”，并呼吁降息"
     },
     {
-      "id": "ae40eed7fab8",
-      "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
-      "summary": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-      "published": "2026-12-28T09:37:00+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普表示不会否决芯片出口限制，美股小幅下挫"
-    },
-    {
-      "id": "d0319111ac26",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T08:29:23+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普表示他不会签署对人工智能芯片出口施加严格限制的法案"
-    },
-    {
-      "id": "bedfc4d4725d",
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "published": "2026-12-23T22:12:49+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "美国和中国将贸易休战延长六个月，同时特朗普正在考虑人工智能芯片出口法案"
-    },
-    {
-      "id": "85c76d7ad6d8",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "published": "2026-12-23T16:40:33+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
-    },
-    {
       "id": "50b1bc26ab32",
       "title": "China stresses Taiwan at 'core of core interests' after Xi-Trump call; Room for 'relying on US for independence' illusion will only shrink further: expert",
       "summary": "",
@@ -131,7 +59,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -142,7 +71,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -153,7 +83,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -164,7 +95,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
