@@ -1,37 +1,13 @@
 {
-  "last_updated": "2026-12-30T00:59:17.544438+00:00",
-  "total": 12,
+  "last_updated": "2026-12-30T11:24:35.998060+00:00",
+  "total": 8,
   "articles": [
-    {
-      "id": "7c0ea66dcdd7",
-      "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
-      "summary": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
-      "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-      "published": "2026-12-29T22:00:17+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "FirstFT：俄罗斯和中国在联合国紧急会议上谴责特朗普对古巴的打击行动"
-    },
-    {
-      "id": "22a4c45078fe",
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "published": "2026-12-29T21:31:47+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普对古巴的打击可能对中国的台湾计划有何影响"
-    },
     {
       "id": "5195df69ca39",
       "title": "Ripple Effects From the Cuba Strikes",
       "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
       "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-      "published": "2026-12-29T20:42:31+00:00",
+      "published": "2026-12-30T06:26:08+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
@@ -39,16 +15,16 @@
       "title_zh": "古巴袭击事件的连锁反应"
     },
     {
-      "id": "356d4c4946a1",
-      "title": "Trump’s reckless trifecta of wars of choice",
-      "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
-      "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
-      "published": "2026-12-29T17:40:36+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
+      "id": "1d69e31cec4a",
+      "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+      "published": "2026-12-30T01:13:03+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普自选的三场鲁莽战争"
+      "source_category": "international",
+      "title_zh": "美国指责古巴与俄罗斯和中国的关系，但特朗普却与两国领导人交好"
     },
     {
       "id": "1b9b6af88af1",
@@ -61,30 +37,6 @@
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "特朗普对古巴的打击可能会使中国在台湾问题上更加有恃无恐"
-    },
-    {
-      "id": "f5e243c457ef",
-      "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
-      "summary": "US Treasuries and other major bond markets fell as investors grew anxious over the risk that President Donald Trump’s attack on Cuba could lead to a protracted conflict that fans inflation and government spending.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-      "published": "2026-12-29T03:58:23+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "古巴袭击事件引发财政和通胀担忧，美国国债价格下跌"
-    },
-    {
-      "id": "07cab37f7eb2",
-      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "published": "2026-12-28T22:50:08+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普关于台湾的言论暗示重大政策变动"
     },
     {
       "id": "bf36fcc35cbe",
@@ -108,7 +60,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
     },
     {
       "id": "2c9f49adac2e",
@@ -131,7 +83,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -142,7 +95,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
