@@ -1,18 +1,42 @@
 {
-  "last_updated": "2026-12-29T19:19:53.253397+00:00",
+  "last_updated": "2026-12-30T00:59:17.544438+00:00",
   "total": 12,
   "articles": [
     {
-      "id": "15bf5a43513d",
-      "title": "Trump says he will let China chip curb bill become law without signing it",
-      "summary": "",
-      "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
-      "published": "2026-12-29T19:20:07.918332+00:00",
-      "source": "Nikkei Asia",
-      "source_color": "#E60012",
+      "id": "7c0ea66dcdd7",
+      "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+      "summary": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
+      "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+      "published": "2026-12-29T22:00:17+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
       "source_lang": "en",
-      "source_category": "asia",
-      "title_zh": "特朗普表示，他将让《中国芯片限制法案》成为法律，但不会签署该法案。"
+      "source_category": "business",
+      "title_zh": "FirstFT：俄罗斯和中国在联合国紧急会议上谴责特朗普对古巴的打击行动"
+    },
+    {
+      "id": "22a4c45078fe",
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "published": "2026-12-29T21:31:47+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普对古巴的打击可能对中国的台湾计划有何影响"
+    },
+    {
+      "id": "5195df69ca39",
+      "title": "Ripple Effects From the Cuba Strikes",
+      "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
+      "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+      "published": "2026-12-29T20:42:31+00:00",
+      "source": "NYT",
+      "source_color": "#444444",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "古巴袭击事件的连锁反应"
     },
     {
       "id": "356d4c4946a1",
@@ -24,31 +48,19 @@
       "source_color": "#C7A000",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普的三场自选战争，三连败的鲁莽之举"
+      "title_zh": "特朗普自选的三场鲁莽战争"
     },
     {
       "id": "1b9b6af88af1",
       "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
       "summary": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
       "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-      "published": "2026-12-29T16:47:55+00:00",
+      "published": "2026-12-29T16:47:56+00:00",
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "特朗普对古巴的打击可能会使中国在台湾问题上更加有恃无恐"
-    },
-    {
-      "id": "652ec346d5cc",
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
-      "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-      "published": "2026-12-29T13:49:17+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普对人工智能芯片限制措施不屑一顾，称台湾是中国的一部分：背后有何原因？"
     },
     {
       "id": "f5e243c457ef",
@@ -72,7 +84,7 @@
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
-      "title_zh": "特朗普关于台湾的言论暗示重大政策转变"
+      "title_zh": "特朗普关于台湾的言论暗示重大政策变动"
     },
     {
       "id": "bf36fcc35cbe",
@@ -85,18 +97,6 @@
       "source_lang": "en",
       "source_category": "business",
       "title_zh": "特朗普称美联储是美国的“最危险敌人”，并呼吁降息"
-    },
-    {
-      "id": "85c76d7ad6d8",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "published": "2026-12-23T16:40:33+00:00",
-      "source": "CNBC",
-      "source_color": "#005594",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "阿联酋“间谍酋长”在民主党掌权前几周放弃了特朗普加密货币的49%股份"
     },
     {
       "id": "50b1bc26ab32",
