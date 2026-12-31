@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-31T11:43:28.242307+00:00",
-  "total": 7,
+  "last_updated": "2026-12-31T19:12:06.523598+00:00",
+  "total": 8,
   "articles": [
+    {
+      "id": "32bc79642c15",
+      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "published": "2026-12-31T18:20:35+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international"
+    },
     {
       "id": "b1ae57f9cb12",
       "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -11,8 +22,7 @@
       "source": "BBC",
       "source_color": "#BB1919",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普签署法案，禁止中国汽车进入美国市场"
+      "source_category": "international"
     },
     {
       "id": "5195df69ca39",
@@ -23,8 +33,7 @@
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "古巴袭击事件的连锁反应"
+      "source_category": "international"
     },
     {
       "id": "1d69e31cec4a",
@@ -35,8 +44,7 @@
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "美国指责古巴与俄罗斯和中国的关系，但特朗普却与两国领导人交好"
+      "source_category": "international"
     },
     {
       "id": "50b1bc26ab32",
@@ -47,8 +55,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
+      "source_category": "chinese_official"
     },
     {
       "id": "2c9f49adac2e",
@@ -59,8 +66,7 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "source_category": "chinese_official"
     },
     {
       "id": "28925d7651b5",
@@ -71,8 +77,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "source_category": "business"
     },
     {
       "id": "b279b93e7dae",
@@ -83,8 +88,7 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
+      "source_category": "business"
     }
   ]
 }
