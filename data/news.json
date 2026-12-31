@@ -1,30 +1,18 @@
 {
-  "last_updated": "2026-12-30T18:49:40.604083+00:00",
-  "total": 10,
+  "last_updated": "2026-12-31T00:42:50.680691+00:00",
+  "total": 9,
   "articles": [
     {
-      "id": "d61194f049b2",
-      "title": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
-      "summary": "An independent beef plant under construction in Texas is being postponed as ranchers reroute limited cattle to an existing Tyson Foods Inc. facility, highlighting the difficulties the Trump administration faces in challenging the largest meatpackers.",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
-      "published": "2026-12-30T17:37:02+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
+      "id": "d6914ac1e5da",
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "published": "2026-12-30T21:00:10+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
       "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "独立牛肉厂暂停运营，牧场主转向泰森"
-    },
-    {
-      "id": "4bde36fb055d",
-      "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-      "summary": "The leaders of Canada, Brazil and Mexico issued a joint statement calling for restraint and an end to further US military action against Cuba. The move comes just two weeks after the creation of their new regional partnership of middle powers, aimed largely at countering President Donald Trump’s influence across the Americas, and days before a threatened doubling of the US tariff rate on all Canadian-made cars and trucks to 50% on Jan. 1. Divya Balji reports on Bloomberg Television. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
-      "published": "2026-12-30T14:19:10+00:00",
-      "source": "Bloomberg",
-      "source_color": "#1976D2",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "古巴事态如何影响美加关税谈判"
+      "source_category": "international",
+      "title_zh": "美国的古巴打击行动是否会助长中国对台湾的主权主张？"
     },
     {
       "id": "5195df69ca39",
@@ -48,7 +36,7 @@
       "source_color": "#444444",
       "source_lang": "en",
       "source_category": "international",
-      "title_zh": "美国指责古巴与俄罗斯和中国的关系，但特朗普与两国领导人交好"
+      "title_zh": "美国指责古巴与俄罗斯和中国的关系，但特朗普却与两国领导人交好"
     },
     {
       "id": "1b9b6af88af1",
@@ -84,7 +72,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家称“依靠美国实现独立”的幻想空间只会进一步缩小"
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -96,7 +84,7 @@
       "source_color": "#CC0000",
       "source_lang": "en",
       "source_category": "chinese_official",
-      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家指出该言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -108,7 +96,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是昔日对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
