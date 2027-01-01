@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-31T19:12:06.523598+00:00",
-  "total": 8,
+  "last_updated": "2027-01-01T00:59:57.559525+00:00",
+  "total": 11,
   "articles": [
+    {
+      "id": "5851ac398fc6",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T23:49:15+00:00",
+      "source": "BBC",
+      "source_color": "#BB1919",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "特朗普在贸易战升级之际对加拿大汽车征收美国关税"
+    },
+    {
+      "id": "e582d7e076e9",
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "published": "2026-12-31T23:47:25+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "中国习近平在新年讲话中敦促台湾人支持“统一”"
+    },
+    {
+      "id": "c0efec52685a",
+      "title": "Trump Weighs Additional Iran Strikes",
+      "summary": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe Mountain has long been cited as a possibility. In a phone call, President Trump told Axios he hasn't decided yet whether to relaunch major strikes against Iran. Brett Bruen, president of the Global Situation Room says another attack on Iran would not improve Gulf security or bring negotiations closer.  (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+      "published": "2026-12-31T19:30:40+00:00",
+      "source": "Bloomberg",
+      "source_color": "#1976D2",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普考虑对伊朗发动更多空袭"
+    },
     {
       "id": "32bc79642c15",
       "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
@@ -11,7 +47,8 @@
       "source": "Al Jazeera",
       "source_color": "#009B77",
       "source_lang": "en",
-      "source_category": "international"
+      "source_category": "international",
+      "title_zh": "出于对美国安全的担忧，特朗普签署针对中国汽车技术的法律"
     },
     {
       "id": "b1ae57f9cb12",
@@ -22,7 +59,8 @@
       "source": "BBC",
       "source_color": "#BB1919",
       "source_lang": "en",
-      "source_category": "international"
+      "source_category": "international",
+      "title_zh": "特朗普签署法案，禁止中国汽车进入美国市场"
     },
     {
       "id": "5195df69ca39",
@@ -33,7 +71,8 @@
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international"
+      "source_category": "international",
+      "title_zh": "古巴袭击事件的连锁反应"
     },
     {
       "id": "1d69e31cec4a",
@@ -44,7 +83,8 @@
       "source": "NYT",
       "source_color": "#444444",
       "source_lang": "en",
-      "source_category": "international"
+      "source_category": "international",
+      "title_zh": "美国指责古巴与俄罗斯和中国的关系，但特朗普与两国领导人交好"
     },
     {
       "id": "50b1bc26ab32",
@@ -55,7 +95,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "习近平与特朗普通话后，中国强调台湾是“核心利益的核心”；专家表示，“依靠美国实现独立”的幻想空间只会进一步缩小。"
     },
     {
       "id": "2c9f49adac2e",
@@ -66,7 +107,8 @@
       "source": "Global Times",
       "source_color": "#CC0000",
       "source_lang": "en",
-      "source_category": "chinese_official"
+      "source_category": "chinese_official",
+      "title_zh": "特朗普声称印度将购买委内瑞拉石油，并欢迎中国的投资；中国专家注意到这些言论“单方面”，印度方面未予确认。"
     },
     {
       "id": "28925d7651b5",
@@ -77,7 +119,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "北京释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
