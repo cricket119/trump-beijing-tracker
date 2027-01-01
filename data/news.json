@@ -1,30 +1,30 @@
 {
-  "last_updated": "2027-01-01T00:59:57.559525+00:00",
-  "total": 11,
+  "last_updated": "2027-01-01T11:56:48.592238+00:00",
+  "total": 8,
   "articles": [
+    {
+      "id": "de528d7b8378",
+      "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+      "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+      "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+      "published": "2027-01-01T05:00:19+00:00",
+      "source": "Financial Times",
+      "source_color": "#C7A000",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普重燃迈阿密古巴流亡者数十年的梦想"
+    },
     {
       "id": "5851ac398fc6",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T23:49:15+00:00",
+      "published": "2027-01-01T04:10:27+00:00",
       "source": "BBC",
       "source_color": "#BB1919",
       "source_lang": "en",
       "source_category": "international",
-      "title_zh": "特朗普在贸易战升级之际对加拿大汽车征收美国关税"
-    },
-    {
-      "id": "e582d7e076e9",
-      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "summary": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "published": "2026-12-31T23:47:25+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "中国习近平在新年讲话中敦促台湾人支持“统一”"
+      "title_zh": "特朗普在贸易战升级之际提高美国对加拿大的汽车关税"
     },
     {
       "id": "c0efec52685a",
@@ -36,19 +36,7 @@
       "source_color": "#1976D2",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普考虑对伊朗发动更多空袭"
-    },
-    {
-      "id": "32bc79642c15",
-      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-      "published": "2026-12-31T18:20:35+00:00",
-      "source": "Al Jazeera",
-      "source_color": "#009B77",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "出于对美国安全的担忧，特朗普签署针对中国汽车技术的法律"
+      "title_zh": "特朗普考虑对伊朗发动更多袭击"
     },
     {
       "id": "b1ae57f9cb12",
@@ -61,30 +49,6 @@
       "source_lang": "en",
       "source_category": "international",
       "title_zh": "特朗普签署法案，禁止中国汽车进入美国市场"
-    },
-    {
-      "id": "5195df69ca39",
-      "title": "Ripple Effects From the Cuba Strikes",
-      "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
-      "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-      "published": "2026-12-30T06:26:08+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "古巴袭击事件的连锁反应"
-    },
-    {
-      "id": "1d69e31cec4a",
-      "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-      "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-      "published": "2026-12-30T01:13:03+00:00",
-      "source": "NYT",
-      "source_color": "#444444",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "美国指责古巴与俄罗斯和中国的关系，但特朗普与两国领导人交好"
     },
     {
       "id": "50b1bc26ab32",
@@ -120,7 +84,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "北京释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
+      "title_zh": "北京方面释放出愿意与特朗普团队（甚至是老对手）进行对话的信号"
     },
     {
       "id": "b279b93e7dae",
@@ -131,7 +95,8 @@
       "source": "WSJ",
       "source_color": "#333333",
       "source_lang": "en",
-      "source_category": "business"
+      "source_category": "business",
+      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
     }
   ]
 }
