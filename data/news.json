@@ -1,7 +1,19 @@
 {
-  "last_updated": "2027-01-02T00:58:09.395116+00:00",
-  "total": 8,
+  "last_updated": "2027-01-02T10:57:14.680226+00:00",
+  "total": 7,
   "articles": [
+    {
+      "id": "b8c46db043dc",
+      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "summary": "China and Russias reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+      "published": "2027-01-02T07:00:06+00:00",
+      "source": "Al Jazeera",
+      "source_color": "#009B77",
+      "source_lang": "en",
+      "source_category": "international",
+      "title_zh": "大声谴责，却从不采取行动：美国为何能对古巴实施打击却不受惩罚"
+    },
     {
       "id": "83fcc7cb98df",
       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
@@ -13,30 +25,6 @@
       "source_lang": "en",
       "source_category": "business",
       "title_zh": "特朗普考虑发动大规模军事打击，英国从伊朗撤回大使馆工作人员"
-    },
-    {
-      "id": "7323df03f283",
-      "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
-      "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
-      "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-      "published": "2027-01-01T05:00:19+00:00",
-      "source": "Financial Times",
-      "source_color": "#C7A000",
-      "source_lang": "en",
-      "source_category": "business",
-      "title_zh": "特朗普下令空袭后，迈阿密的古巴流亡者担心再次失望"
-    },
-    {
-      "id": "5851ac398fc6",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T04:10:27+00:00",
-      "source": "BBC",
-      "source_color": "#BB1919",
-      "source_lang": "en",
-      "source_category": "international",
-      "title_zh": "特朗普在贸易战升级之际对加拿大汽车征收美国关税"
     },
     {
       "id": "b1ae57f9cb12",
@@ -96,7 +84,7 @@
       "source_color": "#333333",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "加拿大正在成为芬太尼出口国，也成为特朗普的目标"
+      "title_zh": "加拿大正在成为芬太尼出口国，也是特朗普的目标"
     }
   ]
 }
