@@ -1,18 +1,30 @@
 {
-  "last_updated": "2027-01-01T19:18:48.887804+00:00",
-  "total": 7,
+  "last_updated": "2027-01-02T00:58:09.395116+00:00",
+  "total": 8,
   "articles": [
     {
-      "id": "de528d7b8378",
-      "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
-      "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+      "id": "83fcc7cb98df",
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "published": "2027-01-01T21:01:48+00:00",
+      "source": "CNBC",
+      "source_color": "#005594",
+      "source_lang": "en",
+      "source_category": "business",
+      "title_zh": "特朗普考虑发动大规模军事打击，英国从伊朗撤回大使馆工作人员"
+    },
+    {
+      "id": "7323df03f283",
+      "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+      "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
       "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
       "published": "2027-01-01T05:00:19+00:00",
       "source": "Financial Times",
       "source_color": "#C7A000",
       "source_lang": "en",
       "source_category": "business",
-      "title_zh": "特朗普重燃迈阿密古巴流亡者数十年的梦想"
+      "title_zh": "特朗普下令空袭后，迈阿密的古巴流亡者担心再次失望"
     },
     {
       "id": "5851ac398fc6",
